@@ -61,6 +61,7 @@ ul { margin: 0; padding: 0; list-style: none; }
 .nav a:not(.btn) { color: rgba(255, 255, 255, 0.82); text-decoration: none; font-size: 0.95rem; font-weight: 500; }
 .nav a:not(.btn):hover { color: #fff; }
 .nav-toggle { display: none; margin-left: auto; background: none; border: 1px solid rgba(255, 255, 255, 0.3); color: #fff; border-radius: 10px; padding: 8px 12px; font: inherit; cursor: pointer; }
+.nav-toggle svg { width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; }
 
 .site-header.scrolled {
   background: rgba(11, 16, 34, 0.86);
@@ -86,7 +87,9 @@ ul { margin: 0; padding: 0; list-style: none; }
 .btn.outline:hover { background: var(--bg-soft); }
 .whatsapp-link { background: #168b55; color: #fff !important; }
 .whatsapp-link:hover { background: #117346; }
+.whatsapp-link svg { width: 22px; height: 22px; fill: currentColor; }
 .contact-floats { position: fixed; right: 22px; bottom: 22px; z-index: 60; display: grid; gap: 12px; }
+.call-float { position: fixed; left: 22px; bottom: 22px; z-index: 60; }
 .whatsapp-float, .call-float {
   width: 56px; height: 56px; display: grid; place-items: center; border-radius: 50%;
   color: #fff; box-shadow: 0 6px 22px rgba(11, 16, 34, 0.24); transition: transform 0.15s;
@@ -236,6 +239,7 @@ section.soft .card { box-shadow: none; }
   .foot-grid { grid-template-columns: 1fr; }
   .bubble { max-width: 94%; }
   .contact-floats { right: 14px; bottom: 14px; gap: 10px; }
+  .call-float { left: 14px; bottom: 14px; }
   .whatsapp-float, .call-float { width: 52px; height: 52px; }
 }
 @media (prefers-reduced-motion: reduce) {
