@@ -86,13 +86,15 @@ ul { margin: 0; padding: 0; list-style: none; }
 .btn.outline:hover { background: var(--bg-soft); }
 .whatsapp-link { background: #168b55; color: #fff !important; }
 .whatsapp-link:hover { background: #117346; }
-.whatsapp-float {
-  position: fixed; right: 22px; bottom: 22px; z-index: 60;
-  display: inline-flex; align-items: center; justify-content: center;
-  padding: 13px 18px; border-radius: 999px; background: #168b55; color: #fff;
-  font-weight: 700; text-decoration: none; box-shadow: 0 6px 22px rgba(11, 16, 34, 0.24);
+.contact-floats { position: fixed; right: 22px; bottom: 22px; z-index: 60; display: grid; gap: 12px; }
+.whatsapp-float, .call-float {
+  width: 56px; height: 56px; display: grid; place-items: center; border-radius: 50%;
+  color: #fff; box-shadow: 0 6px 22px rgba(11, 16, 34, 0.24); transition: transform 0.15s;
 }
-.whatsapp-float:hover { background: #117346; }
+.whatsapp-float { background: #168b55; }
+.call-float { background: var(--primary); }
+.whatsapp-float:hover, .call-float:hover { transform: translateY(-2px); }
+.contact-floats svg { width: 27px; height: 27px; fill: currentColor; }
 
 /* ---------- hero ---------- */
 .hero {
@@ -233,7 +235,8 @@ section.soft .card { box-shadow: none; }
   .people-grid { grid-template-columns: 1fr; }
   .foot-grid { grid-template-columns: 1fr; }
   .bubble { max-width: 94%; }
-  .whatsapp-float { right: 14px; bottom: 14px; }
+  .contact-floats { right: 14px; bottom: 14px; gap: 10px; }
+  .whatsapp-float, .call-float { width: 52px; height: 52px; }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
