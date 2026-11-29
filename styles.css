@@ -54,7 +54,7 @@ ul { margin: 0; padding: 0; list-style: none; }
   margin-bottom: -69px; /* let the hero show through the transparent header */
 }
 .bar { display: flex; align-items: center; gap: 24px; min-height: 68px; }
-.brand { display: inline-flex; align-items: center; gap: 10px; text-decoration: none; color: #fff; }
+.brand { display: inline-flex; align-items: center; gap: 4px; text-decoration: none; color: #fff; }
 .brand svg { width: 34px; height: 34px; }
 .brand .name { font-weight: 700; font-size: 1.25rem; letter-spacing: -0.02em; }
 .nav { display: flex; align-items: center; gap: 22px; margin-left: auto; }
@@ -107,7 +107,7 @@ ul { margin: 0; padding: 0; list-style: none; }
     radial-gradient(700px 420px at 0% 110%, rgba(25, 195, 177, 0.22), transparent 60%),
     linear-gradient(180deg, var(--ink) 0%, #121a3d 100%);
 }
-.hero h1 { color: #fff; }
+.hero h1 { color: #f7f8ff; }
 .hero-grid { display: grid; gap: 48px; padding: 88px 0 98px; align-items: center; grid-template-columns: 1.05fr 0.95fr; }
 .hero-copy { max-width: 590px; }
 .hero h1 {
@@ -115,6 +115,7 @@ ul { margin: 0; padding: 0; list-style: none; }
   font-size: clamp(2.45rem, 4.8vw, 3.45rem); line-height: 1.08;
   letter-spacing: -0.035em; text-wrap: balance;
 }
+.hero h1 span:last-child { color: #b8eff6; }
 .eyebrow {
   display: inline-flex; align-items: center; gap: 8px;
   font-size: 0.82rem; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase;
@@ -237,6 +238,7 @@ section.soft .card { box-shadow: none; }
 }
 @media (max-width: 720px) {
   body { font-size: 16px; }
+  .brand { gap: 2px; }
   section { padding: 60px 0; }
   .nav-toggle { display: inline-block; }
   .nav {
@@ -246,9 +248,16 @@ section.soft .card { box-shadow: none; }
   }
   .nav.open { display: flex; }
   .nav a:not(.btn) { padding: 12px 4px; font-size: 1.02rem; }
-  .hero-grid { padding: 52px 0 60px; gap: 30px; }
+  .hero-grid { padding: 28px 0 52px; gap: 26px; }
   .eyebrow { margin-bottom: 18px; }
-  .hero h1 { font-size: clamp(2.05rem, 9vw, 2.55rem); line-height: 1.12; margin-bottom: 18px; }
+  .hero h1 {
+    max-width: 11.5em; margin: 0 0 18px;
+    font-size: clamp(2.05rem, 8.8vw, 2.45rem); line-height: 1.12;
+    letter-spacing: -0.035em; text-wrap: balance;
+    text-shadow: 0 3px 18px rgba(5, 10, 38, 0.48);
+  }
+  .hero h1 span { display: block; }
+  .hero h1 span:last-child { color: #b8eff6; }
   .hero .lead { font-size: 1.02rem; line-height: 1.58; margin-bottom: 22px; }
   .cta-row { gap: 10px; margin-bottom: 16px; }
   .fineprint { max-width: 34em; }
