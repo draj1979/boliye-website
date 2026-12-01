@@ -156,6 +156,7 @@ section.soft { background: var(--bg-soft); }
 .cols-2 { grid-template-columns: repeat(2, 1fr); }
 .cols-3 { grid-template-columns: repeat(3, 1fr); }
 .cols-4 { grid-template-columns: repeat(4, 1fr); }
+.people-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 .card { background: #fff; border: 1px solid var(--border); border-radius: var(--radius); padding: 24px; box-shadow: var(--shadow); }
 section.soft .card { box-shadow: none; }
 .card p { color: var(--text-2); margin: 0; font-size: 0.98rem; }
