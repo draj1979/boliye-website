@@ -55,6 +55,7 @@ ul { margin: 0; padding: 0; list-style: none; }
 }
 .bar { display: flex; align-items: center; gap: 24px; min-height: 68px; }
 .brand { display: inline-flex; align-items: center; gap: 4px; text-decoration: none; color: #fff; }
+.brand img { transform: translate(2px, 5px); }
 .brand svg { width: 34px; height: 34px; }
 .brand .name { font-weight: 700; font-size: 1.25rem; letter-spacing: -0.02em; }
 .nav { display: flex; align-items: center; gap: 22px; margin-left: auto; }
