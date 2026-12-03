@@ -5,7 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Boliye: AI voice agents for businesses</title>
   <meta name="description" content="Boliye gives registered businesses AI voice agents that answer phone and web calls in Indian languages, from your own documents and FAQs. Plans start at ₹4,999 per month.">
-  <meta name="theme-color" content="#0b1022">
+  <meta property="og:title" content="Boliye: AI voice agents for businesses">
+  <meta property="og:description" content="AI voice agents that answer phone and web calls in Indian languages, from your own documents and FAQs.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#06191c">
   <link rel="icon" type="image/svg+xml" href="assets/favicon-wordmark.svg?v=12">
   <link rel="stylesheet" href="styles.css">
   <script src="site.js" defer></script>
@@ -16,7 +19,7 @@
   <header class="site-header">
     <div class="wrap bar">
       <a class="brand" href="./" aria-label="Boliye home">
-        <img src="assets/logo8.svg" width="68" height="68" alt="">
+        <img src="assets/logo-ripple.svg" width="40" height="40" alt="">
         <span class="name">Boliye</span>
       </a>
       <button class="nav-toggle" type="button" data-nav-toggle aria-label="Open menu" aria-expanded="false" aria-controls="nav"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
@@ -27,6 +30,7 @@
         <a href="#about">About</a>
         <a href="#faq">FAQ</a>
         <a href="https://app.boliye.world/login.html">Sign in</a>
+        <a class="btn small accent" href="start.html#talk">Talk to us</a>
       </nav>
     </div>
   </header>
@@ -34,22 +38,27 @@
   <main id="main">
     <!-- hero -->
     <div class="hero">
+      <div class="rings" aria-hidden="true"></div>
       <div class="wrap hero-grid">
         <div class="hero-copy">
-          <h1><span>Voice agents that answer every call,</span> <span>in your customers' language.</span></h1>
+          <span class="eyebrow">AI voice agents for Indian businesses</span>
+          <h1>Every call answered, <span>in your customers' language.</span></h1>
           <p class="lead">Boliye gives your business AI voice agents that pick up phone and web calls, answer from your own documents and FAQs, and leave you a transcript of every conversation.</p>
           <div class="cta-row">
+            <a class="btn accent" href="start.html#talk">Talk to us <span aria-hidden="true">→</span></a>
             <a class="btn ghost" href="#how">See how it works</a>
           </div>
           <p class="fineprint">For registered businesses · Business KYC required · From ₹4,999 per month</p>
         </div>
 
-        <div>
-          <div class="mock" aria-label="Illustration of a call handled by a Boliye agent">
+        <div class="hero-visual">
+          <div class="mock" role="group" aria-label="Illustration of a call handled by a Boliye agent">
             <div class="mock-head">
-              <strong>Incoming call</strong>
+              <span class="avatar" aria-hidden="true"><img src="assets/logo-ripple.svg" width="30" height="30" alt=""></span>
+              <span class="who"><strong>Sharma Dental</strong><small>Incoming call</small></span>
               <span class="chip green">Answered by your agent</span>
             </div>
+            <div class="wave" aria-hidden="true"><i style="--h:30;--d:-0.00s"></i><i style="--h:55;--d:-0.09s"></i><i style="--h:80;--d:-0.18s"></i><i style="--h:45;--d:-0.27s"></i><i style="--h:95;--d:-0.36s"></i><i style="--h:60;--d:-0.45s"></i><i style="--h:35;--d:-0.54s"></i><i style="--h:70;--d:-0.63s"></i><i style="--h:100;--d:-0.72s"></i><i style="--h:50;--d:-0.81s"></i><i style="--h:75;--d:-0.90s"></i><i style="--h:40;--d:-0.99s"></i><i style="--h:88;--d:-1.08s"></i><i style="--h:58;--d:-1.17s"></i><i style="--h:32;--d:-1.26s"></i><i style="--h:66;--d:-1.35s"></i><i style="--h:92;--d:-1.44s"></i><i style="--h:48;--d:-1.53s"></i><i style="--h:72;--d:-1.62s"></i><i style="--h:36;--d:-1.71s"></i><i style="--h:60;--d:-1.80s"></i><i style="--h:28;--d:-1.89s"></i></div>
             <div class="mock-body">
               <div class="bubble agent"><small>Agent</small>Namaste! Welcome to Sharma Dental. How can I help you today?</div>
               <div class="bubble caller"><small>Caller</small>What time do you open on Saturdays?</div>
@@ -66,19 +75,23 @@
       </div>
     </div>
 
+    <!-- languages -->
+    <div class="languages">
+      <div class="wrap">
+        <p>Tested in four languages, with more Indian languages available</p>
+        <ul><li><span class="word" lang="hi">नमस्ते</span><span class="lang">Hindi</span></li><li><span class="word" lang="en">Hello</span><span class="lang">English</span></li><li><span class="word" lang="mr">नमस्कार</span><span class="lang">Marathi</span></li><li><span class="word" lang="ta">வணக்கம்</span><span class="lang">Tamil</span></li></ul>
+      </div>
+    </div>
+
     <!-- the problem -->
     <section>
       <div class="wrap">
-        <div class="section-head">
-          <div class="kicker">Why voice agents</div>
-          <h2>Customers still pick up the phone. Your team can't always.</h2>
-          <p>Calls arrive after hours, during peaks and in many languages. Hiring for every one of those moments doesn't scale.</p>
-        </div>
-        <div class="grid cols-4">
-          <div class="card"><h3>Calls go unanswered</h3><p>Evenings, weekends and busy hours leave customers on hold or on voicemail.</p></div>
-          <div class="card"><h3>The same questions, again</h3><p>Opening hours, prices, policies and addresses take up your team's day.</p></div>
-          <div class="card"><h3>Many languages</h3><p>Customers want to be understood in the language they speak at home.</p></div>
-          <div class="card"><h3>No record of calls</h3><p>Without transcripts, it is hard to see what customers actually ask for.</p></div>
+        <div class="section-head center"><div class="kicker">Why voice agents</div><h2>Customers still pick up the phone. Your team can't always.</h2><p>Calls arrive after hours, during peaks and in many languages. Hiring for every one of those moments doesn't scale.</p></div>
+        <div class="grid cols-4 problems">
+          <div class="card flat"><div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="M12 7v5l3.5 2"/></svg></div><h3>Calls go unanswered</h3><p>Evenings, weekends and busy hours leave customers on hold or on voicemail.</p></div>
+          <div class="card flat"><div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M17 2l4 4-4 4"/><path d="M3 11V9a3 3 0 0 1 3-3h15"/><path d="M7 22l-4-4 4-4"/><path d="M21 13v2a3 3 0 0 1-3 3H3"/></svg></div><h3>The same questions, again</h3><p>Opening hours, prices, policies and addresses take up your team's day.</p></div>
+          <div class="card flat"><div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="M2.5 12h19M12 2.5c2.6 2.7 4 6 4 9.5s-1.4 6.8-4 9.5c-2.6-2.7-4-6-4-9.5s1.4-6.8 4-9.5z"/></svg></div><h3>Many languages</h3><p>Customers want to be understood in the language they speak at home.</p></div>
+          <div class="card flat"><div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></svg></div><h3>No record of calls</h3><p>Without transcripts, it is hard to see what customers actually ask for.</p></div>
         </div>
       </div>
     </section>
@@ -86,23 +99,21 @@
     <!-- how it works -->
     <section class="soft" id="how">
       <div class="wrap">
-        <div class="section-head">
-          <div class="kicker">How it works</div>
-          <h2>From sign-up to your first call in three steps.</h2>
-        </div>
-        <div class="grid cols-3 steps">
-          <div class="card step">
-            <h3>Register and verify</h3>
-            <p>Sign up as a registered business and complete KYC before choosing a plan.</p>
-          </div>
-          <div class="card step">
-            <h3>Build your agent</h3>
-            <p>Choose its name, language and voice. Add your FAQs and upload documents into knowledge bases it can answer from.</p>
-          </div>
-          <div class="card step">
-            <h3>Go live</h3>
-            <p>Test it in your browser, assign it a phone number, then review every conversation in your dashboard.</p>
-          </div>
+        <div class="section-head center"><div class="kicker">How it works</div><h2>From sign-up to your first call in three steps.</h2></div>
+        <ol class="grid cols-3 steps">
+          <li class="card step"><h3>Register and verify</h3><p>Sign up as a registered business and complete KYC before choosing a plan.</p></li>
+          <li class="card step"><h3>Build your agent</h3><p>Choose its name, language and voice. Add your FAQs and upload documents into knowledge bases it can answer from.</p></li>
+          <li class="card step"><h3>Go live</h3><p>Test it in your browser, assign it a phone number, then review every conversation in your dashboard.</p></li>
+        </ol>
+
+        <div class="flow">
+          <h3>What happens on a call</h3>
+          <ol>
+            <li><div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg></div><strong>A customer calls</strong><span>By phone or from the web</span></li>
+            <li><div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M21 11.5a8.4 8.4 0 0 1-12 7.6L3 21l1.9-5.7A8.4 8.4 0 1 1 21 11.5z"/></svg></div><strong>Your agent answers</strong><span>In the language you chose</span></li>
+            <li><div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></div><strong>It looks things up</strong><span>In your FAQs and documents</span></li>
+            <li><div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></svg></div><strong>You get a transcript</strong><span>Saved in your dashboard</span></li>
+          </ol>
         </div>
       </div>
     </section>
@@ -110,57 +121,35 @@
     <!-- features -->
     <section id="features">
       <div class="wrap">
-        <div class="section-head">
-          <div class="kicker">What you get</div>
-          <h2>Everything a business needs to put a voice agent to work.</h2>
-        </div>
+        <div class="section-head center"><div class="kicker">What you get</div><h2>Everything you need to put a voice agent to work.</h2></div>
         <div class="grid cols-3">
-          <div class="card">
-            <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg></div>
-            <h3>Phone and web calls</h3>
-            <p>Agents answer inbound calls on the numbers you assign, can place outbound calls, and can be tried in your browser.</p>
-          </div>
-          <div class="card">
-            <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></div>
-            <h3>Your own knowledge bases</h3>
-            <p>Upload PDFs, text and notes. Group them into separate knowledge bases and choose which agents use which.</p>
-          </div>
-          <div class="card">
-            <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><circle cx="17.5" cy="9" r="2.4"/><path d="M16 14.3c3 .3 5 2.4 5 5.2"/></svg></div>
-            <h3>Several agents per business</h3>
-            <p>Give sales, support and bookings their own agent, each with its own persona, FAQs, knowledge and phone numbers.</p>
-          </div>
-          <div class="card">
-            <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"/><path d="M2.5 12h19M12 2.5c2.6 2.7 4 6 4 9.5s-1.4 6.8-4 9.5c-2.6-2.7-4-6-4-9.5s1.4-6.8 4-9.5z"/></svg></div>
-            <h3>Indian languages</h3>
-            <p>Built on Indian-language speech models. Hindi, English, Marathi and Tamil have been tested, and more are available.</p>
-          </div>
-          <div class="card">
-            <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M7 15l4-5 3 3 5-7"/></svg></div>
-            <h3>Transcripts and analytics</h3>
-            <p>Every conversation is saved as text with its duration and outcome. Filter it, read it and export it to CSV.</p>
-          </div>
-          <div class="card">
-            <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></div>
-            <h3>Roles for your team</h3>
-            <p>Owners manage agents and knowledge. Operators can review calls and test agents without touching the setup.</p>
-          </div>
+          <div class="card "><div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg></div><h3>Phone and web calls</h3><p>Agents answer inbound calls on the numbers you assign, can place outbound calls, and can be tried in your browser.</p></div>
+          <div class="card "><div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></div><h3>Your own knowledge bases</h3><p>Upload PDFs, text and notes. Group them into separate knowledge bases and choose which agents use which.</p></div>
+          <div class="card "><div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><circle cx="17.5" cy="9" r="2.4"/><path d="M16 14.3c3 .3 5 2.4 5 5.2"/></svg></div><h3>Several agents per business</h3><p>Give sales, support and bookings their own agent, each with its own persona, FAQs, knowledge and phone numbers.</p></div>
+          <div class="card "><div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="M2.5 12h19M12 2.5c2.6 2.7 4 6 4 9.5s-1.4 6.8-4 9.5c-2.6-2.7-4-6-4-9.5s1.4-6.8 4-9.5z"/></svg></div><h3>Indian languages</h3><p>Built on Indian-language speech models. Hindi, English, Marathi and Tamil have been tested, and more are available.</p></div>
+          <div class="card "><div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 3v18h18"/><path d="M7 15l4-5 3 3 5-7"/></svg></div><h3>Transcripts and analytics</h3><p>Every conversation is saved as text with its duration and outcome. Filter it, read it and export it to CSV.</p></div>
+          <div class="card "><div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></div><h3>Roles for your team</h3><p>Owners manage agents and knowledge. Operators can review calls and test agents without touching the setup.</p></div>
         </div>
       </div>
     </section>
 
-    <!-- trust -->
+    <!-- use cases -->
     <section class="soft">
       <div class="wrap">
-        <div class="section-head">
-          <div class="kicker">Built to be trusted</div>
-          <h2>Clear rules about who can use it and what it stores.</h2>
-        </div>
+        <div class="section-head center"><div class="kicker">Where it helps</div><h2>Made for the questions your front desk hears all day.</h2><p>Examples of what you could set an agent up to handle, using your own information.</p></div>
+        <div class="grid cols-4"><div class="card use"><div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/><rect x="3" y="3" width="18" height="18" rx="5"/></svg></div><h3>Clinics</h3><blockquote>“What time do you open on Saturdays?”</blockquote><p>Hours, services, directions and appointment requests.</p></div><div class="card use"><div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M22 9L12 4 2 9l10 5 10-5z"/><path d="M6 11.5V16c0 1.5 2.7 3 6 3s6-1.5 6-3v-4.5"/></svg></div><h3>Schools and coaching</h3><blockquote>“When does the next batch start?”</blockquote><p>Admissions, courses, fees and timings.</p></div><div class="card use"><div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 21V5a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v16M16 9h3a2 2 0 0 1 2 2v10M2 21h20M7 7h1M11 7h1M7 11h1M11 11h1M8 21v-5h3v5"/></svg></div><h3>Hotels and restaurants</h3><blockquote>“Is there parking at your place?”</blockquote><p>Check-in times, menus, facilities and location.</p></div><div class="card use"><div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.2L3 17.8V21h3.2l6.3-6.3a4 4 0 0 0 5.2-5.4L15 12l-3-3z"/></svg></div><h3>Service businesses</h3><blockquote>“Do you cover my area?”</blockquote><p>Service areas, price lists, policies and follow-up requests.</p></div></div>
+      </div>
+    </section>
+
+    <!-- trust -->
+    <section class="dark">
+      <div class="wrap">
+        <div class="section-head center"><div class="kicker">Built to be trusted</div><h2>Clear rules about who can use it and what it stores.</h2></div>
         <div class="grid cols-4">
-          <div class="card"><h3>Verified businesses only</h3><p>Only registered businesses can subscribe, and business KYC is mandatory before sign-up.</p></div>
-          <div class="card"><h3>Your data stays yours</h3><p>Each business's agents, documents and conversations are kept separate from every other business.</p></div>
-          <div class="card"><h3>Text, not audio</h3><p>Conversations are stored as text transcripts. Call audio is not recorded.</p></div>
-          <div class="card"><h3>No guessing</h3><p>Agents are instructed to say when they don't know an answer, not to invent prices or policies.</p></div>
+          <div class="card "><div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 22s8-3.5 8-10V5l-8-3-8 3v7c0 6.5 8 10 8 10z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg></div><h3>Verified businesses only</h3><p>Only registered businesses can subscribe, and business KYC is mandatory before sign-up.</p></div>
+          <div class="card "><div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></div><h3>Your data stays yours</h3><p>Each business's agents, documents and conversations are kept separate from every other business.</p></div>
+          <div class="card "><div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></svg></div><h3>Text, not audio</h3><p>Conversations are stored as text transcripts. Call audio is not recorded.</p></div>
+          <div class="card "><div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="M9.2 9a3 3 0 0 1 5.8 1c0 2-3 2.5-3 4M12 17.5h.01"/></svg></div><h3>No guessing</h3><p>Agents are instructed to say when they don't know an answer, not to invent prices or policies.</p></div>
         </div>
       </div>
     </section>
@@ -168,7 +157,7 @@
     <!-- pricing -->
     <section id="pricing">
       <div class="wrap">
-        <div class="section-head">
+        <div class="section-head center">
           <div class="kicker">Pricing</div>
           <h2>Simple plans that scale with you.</h2>
           <p>Choose the number of voice agents your business needs.</p>
@@ -222,14 +211,14 @@
     <!-- about -->
     <section class="soft" id="about">
       <div class="wrap">
-        <div class="section-head">
+        <div class="section-head center">
           <div class="kicker">About us</div>
           <h2>Built by Inferex Pvt Ltd.</h2>
           <p>Boliye is a product of Inferex Pvt Ltd, a registered company based in Bangalore, built by its founding team.</p>
         </div>
         <div class="grid cols-2 people-grid">
           <article class="card person">
-            <img class="person-photo" src="assets/founder-dharam.jpg" alt="Dharam Tiwari">
+            <img class="person-photo" src="assets/founder-dharam.jpg" alt="Dharam Tiwari" loading="lazy">
             <div>
               <h3>Dharam Tiwari</h3>
               <p class="role">Co-founder and CEO</p>
@@ -238,7 +227,7 @@
             <a class="link" href="https://www.linkedin.com/in/dharamtiwari/" target="_blank" rel="noopener noreferrer">LinkedIn profile ↗</a>
           </article>
           <article class="card person">
-            <img class="person-photo" src="assets/dharmendra.jpeg" alt="Dharmendra Singh">
+            <img class="person-photo" src="assets/dharmendra.jpeg" alt="Dharmendra Singh" loading="lazy">
             <div>
               <h3>Dharmendra Singh</h3>
               <p class="role">Co-founder and CMO</p>
@@ -246,7 +235,7 @@
             <p>25 years of experience in business development and social entrepreneurship.</p>
           </article>
           <article class="card person">
-            <img class="person-photo" src="assets/dhruv2.png" alt="Dhruv">
+            <img class="person-photo" src="assets/dhruv.jpg" alt="Dhruv" loading="lazy">
             <div>
               <h3>Dhruv</h3>
               <p class="role">Co-founder and AI Engineer</p>
@@ -259,7 +248,7 @@
     <!-- faq -->
     <section id="faq">
       <div class="wrap">
-        <div class="section-head">
+        <div class="section-head center">
           <div class="kicker">FAQ</div>
           <h2>Questions, answered.</h2>
         </div>
@@ -293,12 +282,13 @@
     </section>
 
     <!-- closing -->
-    <section style="padding-top: 0">
+    <section class="closing-section">
       <div class="wrap">
         <div class="closing">
           <h2>Give your business a voice that never misses a call.</h2>
           <p>Register your business, complete KYC and choose a plan that fits.</p>
           <div class="cta-row">
+            <a class="btn light" href="start.html#talk">Talk to us</a>
             <a class="btn ghost" href="#pricing">View pricing</a>
           </div>
         </div>
@@ -311,7 +301,7 @@
       <div class="foot-grid">
         <div>
           <a class="brand" href="./" aria-label="Boliye home">
-            <img src="assets/logo8.svg" width="68" height="68" alt="">
+            <img src="assets/logo-ripple.svg" width="40" height="40" alt="">
             <span class="name">Boliye</span>
           </a>
           <p style="margin-top:14px;max-width:26em">AI voice agents for registered businesses, answering calls in the languages your customers speak.</p>
