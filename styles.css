@@ -54,10 +54,10 @@ ul { margin: 0; padding: 0; list-style: none; }
   margin-bottom: -69px; /* let the hero show through the transparent header */
 }
 .bar { display: flex; align-items: center; gap: 24px; min-height: 68px; }
-.brand { display: inline-flex; align-items: center; gap: 4px; text-decoration: none; color: #fff; }
-.brand img { width: 68px; height: 68px; object-fit: contain; }
+.brand { display: inline-flex; align-items: center; gap: 2px; text-decoration: none; color: #fff; }
+.brand img { width: 34px; height: 34px; object-fit: contain; }
 .brand svg { width: 34px; height: 34px; }
-.brand .name { font-weight: 800; font-size: 1.35rem; line-height: 1; letter-spacing: -0.035em; }
+.brand .name { font-weight: 800; font-size: 2.025rem; line-height: 1; letter-spacing: -0.035em; }
 .nav { display: flex; align-items: center; gap: 22px; margin-left: auto; }
 .nav a:not(.btn) { color: rgba(255, 255, 255, 0.82); text-decoration: none; font-size: 0.95rem; font-weight: 500; }
 .nav a:not(.btn):hover { color: #fff; }
@@ -240,7 +240,6 @@ section.soft .card { box-shadow: none; }
 }
 @media (max-width: 720px) {
   body { font-size: 16px; }
-  .brand { gap: 2px; }
   section { padding: 60px 0; }
   .nav-toggle { display: inline-block; }
   .nav {
