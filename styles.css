@@ -54,7 +54,8 @@ ul { margin: 0; padding: 0; list-style: none; }
   margin-bottom: -69px; /* let the hero show through the transparent header */
 }
 .bar { display: flex; align-items: center; gap: 24px; min-height: 68px; }
-.brand { display: inline-flex; align-items: center; text-decoration: none; color: #fff; }
+.brand { display: inline-flex; align-items: center; gap: 4px; text-decoration: none; color: #fff; }
+.brand img { width: 68px; height: 68px; object-fit: contain; }
 .brand svg { width: 34px; height: 34px; }
 .brand .name { font-weight: 800; font-size: 1.35rem; line-height: 1; letter-spacing: -0.035em; }
 .nav { display: flex; align-items: center; gap: 22px; margin-left: auto; }
